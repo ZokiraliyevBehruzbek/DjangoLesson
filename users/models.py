@@ -9,6 +9,8 @@ class User(AbstractUser):
     """
     # Example of an additional field
     bio = models.TextField(blank=True, null=True)
+    count = models.IntegerField(blank=True, null=True)
+    word = models.TextField(blank=True, null=True)
 
     def __str__(self):
         return self.username
@@ -16,3 +18,13 @@ class User(AbstractUser):
     class Meta:
         db_table = "users"        
 
+# class Words(AbstractUser):
+
+#     count = models.IntegerField(blank=True)
+#     word = models.TextField(blank=True)
+
+#     def __str__(self):
+#         return super().__str__()
+    
+#     class Meta:
+#         db_table = "words"

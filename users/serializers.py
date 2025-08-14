@@ -24,3 +24,11 @@ class UserSerializer(serializers.ModelSerializer):
             "password",
             "is_superuser",
         ]
+
+# class WordsSerializers(serializers.Serializer):
+#     class Meta:
+#         model = Words
+#         fields= [
+#             "count",
+#             "word"
+#         ]
