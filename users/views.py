@@ -20,6 +20,7 @@ from users.serializers import UserSerializer
         ListAPIView, CreateAPIView, ListCreateAPIView RetrieveAPIView, UpdateAPIView, DestroyAPIView
 """
 
+# fake = Faker()
 
 
 
