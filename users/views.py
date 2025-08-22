@@ -5,6 +5,7 @@ from drf_yasg.utils import swagger_auto_schema
 from drf_yasg import openapi
 from rest_framework.generics import GenericAPIView
 from rest_framework.permissions import IsAuthenticated
+from rest_framework_simplejwt.tokens import RefreshToken
 
 from users.models import User
 from users.serializers import UserSerializer
@@ -19,15 +20,7 @@ from users.serializers import UserSerializer
         ListAPIView, CreateAPIView, ListCreateAPIView RetrieveAPIView, UpdateAPIView, DestroyAPIView
 """
 
-from rest_framework.response import Response
-from rest_framework import status
-from rest_framework.decorators import api_view
-from drf_yasg.utils import swagger_auto_schema
-from drf_yasg import openapi
-from rest_framework_simplejwt.tokens import RefreshToken
 
-from users.models import User
-from users.serializers import UserSerializer
 
 
 # @swagger_auto_schema(

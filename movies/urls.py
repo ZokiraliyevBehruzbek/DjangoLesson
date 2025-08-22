@@ -1,8 +1,8 @@
 from django.urls import path
 
-from movies.views import MovieDetailView, MovieListView
+from movies.views import MovieDetailView, MovieViewSet
 
 urlpatterns = [
-    path("list/", MovieListView.as_view(), name="movie-list"),
+    path("list/", MovieViewSet.as_view({'get': 'list'}), name="movie-list"),
     path("detail/<int:id>/", MovieDetailView.as_view(), name="movie-detail"),
 ]

@@ -1,23 +1,17 @@
-from rest_framework.generics import ListAPIView, RetrieveAPIView
+from rest_framework.generics import RetrieveAPIView
 
 from movies.models import Movie
+from rest_framework import viewsets
 from movies.serializers import MovieSerializer
 
 
-class MovieListView(ListAPIView):
-    """
-    View to list all movies.
-    """
+# class MovieListView(ListAPIView):
+#     queryset = Movie.objects.all()
+#     serializer_class = MovieSerializer
 
-    # Define the queryset to retrieve all movies
+class MovieViewSet(viewsets.ReadOnlyModelViewSet):
     queryset = Movie.objects.all()
-
-    # Specify the serializer class to use for the response
     serializer_class = MovieSerializer
-
-    # Optionally, you can add permission classes if needed
-    # permission_classes = [IsAuthenticated]
-
 
 class MovieDetailView(RetrieveAPIView):
     queryset = Movie.objects.all()
